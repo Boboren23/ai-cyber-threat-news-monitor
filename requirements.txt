@@ -1,0 +1,11 @@
+# ---------------------------------------------------------------------------
+# Runtime dependencies
+# Deliberately small: SQLite is part of the Python standard library, so the
+# project runs without Docker, a database server, or cloud infrastructure.
+# ---------------------------------------------------------------------------
+beautifulsoup4>=4.12.3,<5.0
+lxml>=5.2.0,<7.0
+pandas>=2.2.0,<4.0
+python-dateutil>=2.9.0,<3.0
+python-dotenv>=1.0.1,<2.0
+requests>=2.32.0,<3.0

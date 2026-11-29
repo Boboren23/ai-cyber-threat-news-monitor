@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SYNTHETIC DEMO DATA. Every headline, domain and date below is fictional and
+  exists only to make `python main.py --demo` deterministic and offline-safe.
+  Do not treat this feed as real threat intelligence.
+-->
+<rss version="2.0">
+  <channel>
+    <title>Demo Hacker Wire (synthetic)</title>
+    <link>https://demo.example.com/the-hacker-wire</link>
+    <description>Fictional headlines used exclusively for offline demonstrations.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>Critical Zero-Day in Edge VPN Appliances Exploited in the Wild</title>
+      <link>https://demo.example.com/the-hacker-wire/edge-vpn-zero-day?utm_source=rss&amp;utm_medium=feed</link>
+      <pubDate>Thu, 27 Nov 2026 14:05:00 GMT</pubDate>
+      <description><![CDATA[Researchers say an unauthenticated remote code execution flaw is being actively exploited against internet-facing VPN gateways. An emergency patch is available.]]></description>
+    </item>
+
+    <item>
+      <title>CISA Adds Three Actively Exploited Flaws to Its KEV Catalog</title>
+      <link>https://demo.example.com/the-hacker-wire/cisa-kev-update</link>
+      <pubDate>Thu, 27 Nov 2026 09:40:00 GMT</pubDate>
+      <description><![CDATA[Federal agencies have three weeks to remediate vulnerabilities affecting collaboration and remote-access products.]]></description>
+    </item>
+
+    <item>
+      <title>New Linux Backdoor Distributed Through Malicious npm Packages</title>
+      <link>https://demo.example.com/the-hacker-wire/linux-backdoor-npm</link>
+      <pubDate>Wed, 26 Nov 2026 16:20:00 GMT</pubDate>
+      <description><![CDATA[Sixteen typosquatted packages were removed from the registry after researchers identified a software supply chain implant targeting developer workstations.]]></description>
+    </item>
+
+    <item>
+      <title>DDoS-for-Hire Service Dismantled After Coordinated Global Takedown</title>
+      <link>https://demo.example.com/the-hacker-wire/ddos-service-takedown</link>
+      <pubDate>Wed, 26 Nov 2026 08:10:00 GMT</pubDate>
+      <description><![CDATA[Law enforcement agencies seized infrastructure linked to a booter service used in thousands of denial-of-service attacks.]]></description>
+    </item>
+
+    <item>
+      <title>Researchers Disclose Authentication Bypass in Popular Identity Platform</title>
+      <link>https://demo.example.com/the-hacker-wire/identity-platform-auth-bypass</link>
+      <pubDate>Tue, 25 Nov 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[The vendor has released a patch for a high-severity flaw that could let an attacker impersonate privileged users under specific configurations.]]></description>
+    </item>
+  </channel>
+</rss>

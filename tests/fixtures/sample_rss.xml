@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sample Security RSS</title>
+    <link>https://news.example.org/</link>
+    <description>Fixture used by automated tests.</description>
+
+    <item>
+      <title>Critical RCE in Example Gateway</title>
+      <link>https://news.example.org/example-gateway?utm_source=feed&amp;ref=home&amp;id=7</link>
+      <pubDate>Thu, 27 Nov 2026 14:05:00 GMT</pubDate>
+      <description><![CDATA[<p>Unauthenticated attackers can execute code &amp; move laterally.</p>]]></description>
+    </item>
+
+    <item>
+      <title>Ransomware Crew Targets Hospitals</title>
+      <link>https://news.example.org/ransomware-hospitals</link>
+      <pubDate>not-a-real-date</pubDate>
+      <description>Extortion group claims to have encrypted patient systems.</description>
+    </item>
+
+    <item>
+      <title>Duplicate Gateway Story</title>
+      <link>https://news.example.org/example-gateway?id=7</link>
+      <pubDate>Thu, 27 Nov 2026 14:05:00 GMT</pubDate>
+      <description>This URL should deduplicate against the first item.</description>
+    </item>
+  </channel>
+</rss>

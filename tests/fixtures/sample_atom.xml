@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sample Security Atom</title>
+  <link href="https://atom.example.org/feed"/>
+  <updated>2026-11-27T16:00:00Z</updated>
+  <id>urn:uuid:fixture-feed</id>
+
+  <entry>
+    <title>Phishing Campaign Bypasses MFA</title>
+    <link rel="self" href="https://atom.example.org/feed"/>
+    <link rel="alternate" href="https://atom.example.org/phishing-mfa"/>
+    <published>2026-11-20T10:15:00Z</published>
+    <summary type="html">&lt;b&gt;Credential phishing&lt;/b&gt; targets administrators.</summary>
+  </entry>
+
+  <entry>
+    <title>Attackers Exploit Public-Facing VPN</title>
+    <link rel="alternate" href="https://atom.example.org/vpn-exploit"/>
+    <updated>2026-11-21T09:00:00+00:00</updated>
+    <summary>Patch is available for an actively exploited flaw.</summary>
+  </entry>
+</feed>

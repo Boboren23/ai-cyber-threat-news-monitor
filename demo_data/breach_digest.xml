@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC DEMO DATA: fictional headlines for offline evaluation only. -->
+<rss version="2.0">
+  <channel>
+    <title>Demo Breach Digest (synthetic)</title>
+    <link>https://demo.example.com/breach-digest</link>
+    <description>Fictional data-breach, phishing and supply-chain headlines for demos.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>Data Breach Exposes 2.3 Million Customer Records at Retail Chain</title>
+      <link>https://demo.example.com/breach-digest/retail-breach</link>
+      <pubDate>Thu, 27 Nov 2026 17:45:00 GMT</pubDate>
+      <description><![CDATA[Names, email addresses and partial payment metadata were accessed through a compromised vendor portal, the retailer said.]]></description>
+    </item>
+
+    <item>
+      <title>Credential Phishing Campaign Targets Microsoft 365 Administrators</title>
+      <link>https://demo.example.com/breach-digest/m365-phishing</link>
+      <pubDate>Thu, 27 Nov 2026 08:20:00 GMT</pubDate>
+      <description><![CDATA[Attackers use device-code phishing to bypass multi-factor authentication and steal email messages, security researchers warn.]]></description>
+    </item>
+
+    <item>
+      <title>Cloud Misconfiguration Leaked Internal Keys for Logistics Provider</title>
+      <link>https://demo.example.com/breach-digest/cloud-key-leak</link>
+      <pubDate>Wed, 26 Nov 2026 13:10:00 GMT</pubDate>
+      <description><![CDATA[An exposed storage bucket contained API credentials and customer data before the company restricted public access.]]></description>
+    </item>
+
+    <item>
+      <title>Threat Actors Abuse GitHub Repositories to Deliver Info-Stealing Malware</title>
+      <link>https://demo.example.com/breach-digest/github-infostealer</link>
+      <pubDate>Tue, 25 Nov 2026 11:55:00 GMT</pubDate>
+      <description><![CDATA[The campaign distributes a trojan hidden in fake developer utilities, then harvests browser credentials and session tokens.]]></description>
+    </item>
+
+    <item>
+      <title>Supply Chain Attack Compromises Updates for Accounting Software</title>
+      <link>https://demo.example.com/breach-digest/accounting-supply-chain</link>
+      <pubDate>Tue, 25 Nov 2026 06:40:00 GMT</pubDate>
+      <description><![CDATA[A malicious update was briefly distributed to customers after an attacker gained access to a build pipeline.]]></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC DEMO DATA: fictional headlines for offline evaluation only. -->
+<rss version="2.0">
+  <channel>
+    <title>Demo Ransomware Watch (synthetic)</title>
+    <link>https://demo.example.com/ransomware-watch</link>
+    <description>Fictional extortion and ransomware headlines for demos.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>Akira Ransomware Claims Attack on Regional Healthcare Network</title>
+      <link>https://demo.example.com/ransomware-watch/akira-healthcare</link>
+      <pubDate>Fri, 28 Nov 2026 07:15:00 GMT</pubDate>
+      <description><![CDATA[The extortion group claims it encrypted systems supporting patient scheduling and says a ransom demand has been issued. The provider has not confirmed the scope.]]></description>
+    </item>
+
+    <item>
+      <title>Ransomware Operators Exploit Unpatched Backup Servers, Agency Warns</title>
+      <link>https://demo.example.com/ransomware-watch/backup-server-exploitation</link>
+      <pubDate>Thu, 27 Nov 2026 12:25:00 GMT</pubDate>
+      <description><![CDATA[A joint advisory describes attacks against internet-exposed backup appliances lacking the latest security updates.]]></description>
+    </item>
+
+    <item>
+      <title>New Variant Deploys Double-Extortion Playbook Against Manufacturers</title>
+      <link>https://demo.example.com/ransomware-watch/double-extortion-manufacturing</link>
+      <pubDate>Wed, 26 Nov 2026 21:05:00 GMT</pubDate>
+      <description><![CDATA[The encryptor steals files before locking systems, then threatens to publish sensitive engineering documents.]]></description>
+    </item>
+
+    <item>
+      <title>Insurance Giant Confirms Ransomware Incident, Says Operations Recovering</title>
+      <link>https://demo.example.com/ransomware-watch/insurer-incident</link>
+      <pubDate>Wed, 26 Nov 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[The company isolated affected systems and notified regulators, but has not disclosed whether customer data was stolen.]]></description>
+    </item>
+
+    <item>
+      <title>Ransomware Negotiations Linked to $42 Million in Crypto Payments</title>
+      <link>https://demo.example.com/ransomware-watch/crypto-payments-analysis</link>
+      <pubDate>Tue, 25 Nov 2026 15:35:00 GMT</pubDate>
+      <description><![CDATA[Blockchain researchers traced payments from extortion victims to wallets controlled by a suspected ransomware affiliate.]]></description>
+    </item>
+  </channel>
+</rss>
